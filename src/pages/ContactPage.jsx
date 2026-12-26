@@ -213,7 +213,7 @@ export default function ContactPage({ cms, lang }) {
               className="map-frame"
               src={settings.mapsEmbedUrl}
               title={lang === 'tr' ? 'VetPulse Konum Haritası' : 'VetPulse Location Map'}
-              loading="lazy"
+              loading="eager"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
             />

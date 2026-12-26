@@ -61,7 +61,7 @@ export default function GalleryPage({ cms, lang }) {
               >
                 <div className="card-media">
                   <img
-                    src={item.type === 'video' ? item.poster || './images/hero-clinic.png' : item.url}
+                    src={item.type === 'video' ? item.poster || './images/hero-clinic.jpg' : item.url}
                     alt={item.title?.[lang]}
                   />
                   {item.category?.[lang] && <span className="card-tag">{item.category[lang]}</span>}

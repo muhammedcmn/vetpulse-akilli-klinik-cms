@@ -23,7 +23,7 @@ export default function CorporatePage({ cms, lang }) {
             ))}
           </div>
           <div className="media-rounded">
-            <img src={corp.image || './images/corporate-facility.png'} alt={corp.title?.[lang]} />
+            <img src={corp.image || './images/corporate-facility.jpg'} alt={corp.title?.[lang]} />
           </div>
         </div>
 

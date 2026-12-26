@@ -22,11 +22,11 @@
       "tr": "Pazartesi – Cumartesi: 08:30 – 20:00 · Acil Telemetri İzleme: 7/24",
       "en": "Monday – Saturday: 08:30 – 20:00 · Emergency Telemetry Monitoring: 24/7"
     },
-    "mapsEmbedUrl": "https://maps.google.com/maps?q=ITU%20ARI%20Teknokent%20Maslak%20Istanbul&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    "mapsEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=29.015%2C41.100%2C29.035%2C41.112&layer=mapnik&marker=41.1062%2C29.0248",
     "promoVideo": {
       "type": "local",
       "url": "./videos/vetpulse-promo.webm",
-      "poster": "./images/hero-clinic.png",
+      "poster": "./images/hero-clinic.jpg",
       "title": {
         "tr": "VetPulse Akıllı Veteriner Kliniği Sistem Tanıtımı",
         "en": "VetPulse Smart Veterinary Clinic System Overview"
@@ -67,7 +67,7 @@
         "tr": "İletişime Geç",
         "en": "Contact Us"
       },
-      "heroImage": "./images/hero-clinic.png",
+      "heroImage": "./images/hero-clinic.jpg",
       "stats": [
         {
           "value": "42+",
@@ -164,7 +164,7 @@
         "tr": "Veteriner sağlığında ölçülebilir, güvenilir ve sürdürülebilir dijital klinik altyapısı",
         "en": "Measurable, reliable, and sustainable digital clinic infrastructure for veterinary medicine"
       },
-      "image": "./images/corporate-facility.png",
+      "image": "./images/corporate-facility.jpg",
       "introTitle": {
         "tr": "Biz Kimiz? VetPulse Teknolojisi",
         "en": "Who We Are: The VetPulse Story"
@@ -372,7 +372,7 @@
     },
     "solutions": {
       "title": {
-        "tr": "Çözümlerimiz",
+        "tr": "Çözümler",
         "en": "Solutions"
       },
       "subtitle": {
@@ -382,7 +382,7 @@
       "items": [
         {
           "id": "sol-automation",
-          "image": "./images/solution-automation.png",
+          "image": "./images/solution-automation.jpg",
           "tag": {
             "tr": "Otomasyon Senaryoları",
             "en": "Automation Scenarios"
@@ -414,7 +414,7 @@
         },
         {
           "id": "sol-sensors",
-          "image": "./images/solution-sensors.png",
+          "image": "./images/solution-sensors.jpg",
           "tag": {
             "tr": "IoT Sensör Sistemleri",
             "en": "IoT Sensor Systems"
@@ -446,7 +446,7 @@
         },
         {
           "id": "sol-app",
-          "image": "./images/solution-app.png",
+          "image": "./images/solution-app.jpg",
           "tag": {
             "tr": "Mobil & Web Uygulama",
             "en": "Mobile & Web App"
@@ -478,7 +478,7 @@
         },
         {
           "id": "sol-ai",
-          "image": "./images/solution-ai.png",
+          "image": "./images/solution-ai.jpg",
           "tag": {
             "tr": "Yapay Zekâ & Triyaj",
             "en": "AI & Smart Triage"
@@ -522,7 +522,7 @@
       "members": [
         {
           "id": "team-1",
-          "image": "./images/team-1.png",
+          "image": "./images/team-1.jpg",
           "name": "Dr. Selin Demirtaş",
           "role": {
             "tr": "Baş Veteriner Klinik Danışmanı & Kurucu Ortak",
@@ -539,7 +539,7 @@
         },
         {
           "id": "team-2",
-          "image": "./images/team-2.png",
+          "image": "./images/team-2.jpg",
           "name": "Müh. Kerem Aksoy",
           "role": {
             "tr": "IoT ve Gömülü Sensör Sistemleri Lideri",
@@ -556,7 +556,7 @@
         },
         {
           "id": "team-3",
-          "image": "./images/team-3.png",
+          "image": "./images/team-3.jpg",
           "name": "Elif Kaya",
           "role": {
             "tr": "Akıllı Klinik Yazılım Mimarı",
@@ -573,7 +573,7 @@
         },
         {
           "id": "team-4",
-          "image": "./images/team-4.png",
+          "image": "./images/team-4.jpg",
           "name": "Burak Yılmaz",
           "role": {
             "tr": "Yapay Zekâ ve Biyomedikal Veri Bilimcisi",
@@ -603,7 +603,7 @@
         {
           "id": "gal-1",
           "type": "image",
-          "url": "./images/hero-clinic.png",
+          "url": "./images/hero-clinic.jpg",
           "category": {
             "tr": "Muayene & Vital",
             "en": "Exam & Vitals"
@@ -620,7 +620,7 @@
         {
           "id": "gal-2",
           "type": "image",
-          "url": "./images/corporate-facility.png",
+          "url": "./images/corporate-facility.jpg",
           "category": {
             "tr": "Kontrol Merkezi",
             "en": "Control Center"
@@ -637,7 +637,7 @@
         {
           "id": "gal-3",
           "type": "image",
-          "url": "./images/solution-automation.png",
+          "url": "./images/solution-automation.jpg",
           "category": {
             "tr": "Yoğun Bakım",
             "en": "ICU Automation"
@@ -654,7 +654,7 @@
         {
           "id": "gal-4",
           "type": "image",
-          "url": "./images/solution-sensors.png",
+          "url": "./images/solution-sensors.jpg",
           "category": {
             "tr": "IoT Sensör",
             "en": "IoT Sensor"
@@ -671,7 +671,7 @@
         {
           "id": "gal-5",
           "type": "image",
-          "url": "./images/gallery-5.png",
+          "url": "./images/gallery-5.jpg",
           "category": {
             "tr": "Sterilizasyon",
             "en": "Sterilization"
@@ -688,7 +688,7 @@
         {
           "id": "gal-6",
           "type": "image",
-          "url": "./images/gallery-6.png",
+          "url": "./images/gallery-6.jpg",
           "category": {
             "tr": "Soğuk Zincir",
             "en": "Cold Chain"
@@ -705,7 +705,7 @@
         {
           "id": "gal-7",
           "type": "image",
-          "url": "./images/gallery-7.png",
+          "url": "./images/gallery-7.jpg",
           "category": {
             "tr": "Çevresel Sensör",
             "en": "Air Quality"
@@ -722,7 +722,7 @@
         {
           "id": "gal-8",
           "type": "image",
-          "url": "./images/gallery-8.png",
+          "url": "./images/gallery-8.jpg",
           "category": {
             "tr": "Tele-Veterinerlik",
             "en": "Tele-Vet"
@@ -740,7 +740,7 @@
           "id": "gal-video-1",
           "type": "video",
           "url": "./videos/vetpulse-promo.webm",
-          "poster": "./images/hero-clinic.png",
+          "poster": "./images/hero-clinic.jpg",
           "category": {
             "tr": "Tanıtım Videosu",
             "en": "Promo Video"
@@ -768,7 +768,7 @@
       "items": [
         {
           "id": "iot-yogun-bakim-vital-takip",
-          "image": "./images/solution-automation.png",
+          "image": "./images/solution-automation.jpg",
           "date": "2026-12-12",
           "readTime": {
             "tr": "5 dk okuma",
@@ -818,7 +818,7 @@
         },
         {
           "id": "soguk-zincir-asi-guvenligi",
-          "image": "./images/gallery-6.png",
+          "image": "./images/gallery-6.jpg",
           "date": "2026-12-03",
           "readTime": {
             "tr": "4 dk okuma",
@@ -868,7 +868,7 @@
         },
         {
           "id": "mobil-klinik-uygulamalari-iletisim",
-          "image": "./images/solution-app.png",
+          "image": "./images/solution-app.jpg",
           "date": "2026-11-24",
           "readTime": {
             "tr": "4 dk okuma",

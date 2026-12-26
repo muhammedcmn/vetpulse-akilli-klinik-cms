@@ -25,7 +25,7 @@ export default function SmartVideoPlayer({ video, lang = 'tr', showCaption = tru
           controls
           playsInline
           preload="metadata"
-          poster={video.poster || './images/hero-clinic.png'}
+          poster={video.poster || './images/hero-clinic.jpg'}
         >
           <source src={video.url} type={video.url.endsWith('.mp4') ? 'video/mp4' : 'video/webm'} />
           {lang === 'tr'

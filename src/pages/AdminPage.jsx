@@ -311,7 +311,7 @@ export default function AdminPage({ cms, onCmsSaved }) {
     const newId = 'makale-' + Date.now();
     const newArt = {
       id: newId,
-      image: './images/solution-sensors.png',
+      image: './images/solution-sensors.jpg',
       date: new Date().toISOString().slice(0, 10),
       readTime: { tr: '4 dk okuma', en: '4 min read' },
       author: 'Dr. Selin Demirtaş',
@@ -366,8 +366,8 @@ export default function AdminPage({ cms, onCmsSaved }) {
     const newItem = {
       id: newId,
       type: 'image',
-      url: './images/hero-clinic.png',
-      poster: './images/hero-clinic.png',
+      url: './images/hero-clinic.jpg',
+      poster: './images/hero-clinic.jpg',
       category: { tr: 'Klinik', en: 'Clinic' },
       title: { tr: 'Yeni Galeri Öğesi', en: 'New Gallery Item' },
       description: { tr: 'Açıklama metni...', en: 'Description text...' }
@@ -624,6 +624,30 @@ export default function AdminPage({ cms, onCmsSaved }) {
 
             {editingPageKey === 'home' && (
               <>
+                <div className="form-group">
+                  <label>Hero Görseli URL veya Dosyadan Yükle</label>
+                  <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', alignItems: 'center' }}>
+                    <input
+                      className="form-control"
+                      style={{ flex: 1, minWidth: '220px' }}
+                      value={draft.pages.home.heroImage || ''}
+                      onChange={(e) => updatePageField('home', 'heroImage', e.target.value)}
+                    />
+                    <label className="file-upload-btn">
+                      <Upload size={14} />
+                      <span>Görsel Yükle</span>
+                      <input
+                        type="file"
+                        accept="image/*"
+                        style={{ display: 'none' }}
+                        onChange={async (e) => {
+                          const f = e.target.files?.[0];
+                          if (f) updatePageField('home', 'heroImage', await fileToDataUrl(f));
+                        }}
+                      />
+                    </label>
+                  </div>
+                </div>
                 <BilingualInput
                   label="Hero Üst Rozeti"
                   value={draft.pages.home.heroBadge}
@@ -667,6 +691,30 @@ export default function AdminPage({ cms, onCmsSaved }) {
 
             {editingPageKey === 'corporate' && (
               <>
+                <div className="form-group">
+                  <label>Kurumsal Tanıtım Fotoğrafı URL veya Dosyadan Yükle</label>
+                  <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', alignItems: 'center' }}>
+                    <input
+                      className="form-control"
+                      style={{ flex: 1, minWidth: '220px' }}
+                      value={draft.pages.corporate.image || ''}
+                      onChange={(e) => updatePageField('corporate', 'image', e.target.value)}
+                    />
+                    <label className="file-upload-btn">
+                      <Upload size={14} />
+                      <span>Görsel Yükle</span>
+                      <input
+                        type="file"
+                        accept="image/*"
+                        style={{ display: 'none' }}
+                        onChange={async (e) => {
+                          const f = e.target.files?.[0];
+                          if (f) updatePageField('corporate', 'image', await fileToDataUrl(f));
+                        }}
+                      />
+                    </label>
+                  </div>
+                </div>
                 <BilingualInput
                   label="Sayfa Başlığı"
                   value={draft.pages.corporate.title}
@@ -714,6 +762,86 @@ export default function AdminPage({ cms, onCmsSaved }) {
                   value={draft.pages.corporate.tableTitle}
                   onChange={(v) => updatePageField('corporate', 'tableTitle', v)}
                 />
+
+                <div className="info-box" style={{ marginBottom: '1.25rem', background: '#f8fafc' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.85rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+                    <h4 style={{ margin: 0 }}>Cihaz ve Teknolojiler Tablosu Satırları ({(draft.pages.corporate.devices || []).length})</h4>
+                    <button
+                      type="button"
+                      className="btn btn-primary btn-sm"
+                      onClick={() => {
+                        const next = [
+                          ...(draft.pages.corporate.devices || []),
+                          {
+                            name: { tr: 'Yeni Cihaz / Sensör', en: 'New Device / Sensor' },
+                            protocol: { tr: 'Protokol / Özellik', en: 'Protocol / Specs' },
+                            usage: { tr: 'Klinik kullanım alanı', en: 'Clinical application' },
+                            accuracy: { tr: '±0.1', en: '±0.1' }
+                          }
+                        ];
+                        updatePageField('corporate', 'devices', next);
+                      }}
+                    >
+                      <Plus size={14} />
+                      <span>Yeni Cihaz Satırı Ekle</span>
+                    </button>
+                  </div>
+                  {(draft.pages.corporate.devices || []).map((dev, idx) => (
+                    <div key={idx} className="info-box" style={{ marginBottom: '0.85rem' }}>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.6rem' }}>
+                        <strong>Satır #{idx + 1}: {dev.name?.tr}</strong>
+                        <button
+                          type="button"
+                          className="btn btn-danger btn-sm"
+                          onClick={() => {
+                            const next = (draft.pages.corporate.devices || []).filter((_, i) => i !== idx);
+                            updatePageField('corporate', 'devices', next);
+                          }}
+                        >
+                          <Trash2 size={14} />
+                          <span>Sil</span>
+                        </button>
+                      </div>
+                      <BilingualInput
+                        label="Cihaz / Sensör Adı"
+                        value={dev.name}
+                        onChange={(v) => {
+                          const next = [...draft.pages.corporate.devices];
+                          next[idx] = { ...next[idx], name: v };
+                          updatePageField('corporate', 'devices', next);
+                        }}
+                      />
+                      <BilingualInput
+                        label="Protokol & Teknik Özellik"
+                        value={dev.protocol}
+                        onChange={(v) => {
+                          const next = [...draft.pages.corporate.devices];
+                          next[idx] = { ...next[idx], protocol: v };
+                          updatePageField('corporate', 'devices', next);
+                        }}
+                      />
+                      <BilingualInput
+                        label="Klinik Kullanım Alanı"
+                        value={dev.usage}
+                        onChange={(v) => {
+                          const next = [...draft.pages.corporate.devices];
+                          next[idx] = { ...next[idx], usage: v };
+                          updatePageField('corporate', 'devices', next);
+                        }}
+                      />
+                      <BilingualInput
+                        label="Ölçüm Hassasiyeti"
+                        value={dev.accuracy}
+                        onChange={(v) => {
+                          const next = [...draft.pages.corporate.devices];
+                          next[idx] = { ...next[idx], accuracy: v };
+                          updatePageField('corporate', 'devices', next);
+                        }}
+                      />
+                    </div>
+                  ))}
+                </div>
+
                 <BilingualInput
                   label="Sıralı Liste Maddeleri (her satır bir adım)"
                   value={{
@@ -759,9 +887,88 @@ export default function AdminPage({ cms, onCmsSaved }) {
                   value={draft.pages.solutions.subtitle}
                   onChange={(v) => updatePageField('solutions', 'subtitle', v)}
                 />
+                <div style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: '1rem' }}>
+                  <button
+                    type="button"
+                    className="btn btn-primary btn-sm"
+                    onClick={() => {
+                      const next = [
+                        ...(draft.pages.solutions.items || []),
+                        {
+                          id: 'sol-' + Date.now(),
+                          image: './images/solution-automation.jpg',
+                          tag: { tr: 'Yeni Çözüm', en: 'New Solution' },
+                          title: { tr: 'Yeni Akıllı Klinik Çözümü', en: 'New Smart Clinic Solution' },
+                          summary: { tr: 'Kısa tanıtım...', en: 'Short summary...' },
+                          description: { tr: 'Detaylı açıklama metni...', en: 'Detailed description...' },
+                          features: { tr: ['Özellik 1'], en: ['Feature 1'] }
+                        }
+                      ];
+                      updatePageField('solutions', 'items', next);
+                    }}
+                  >
+                    <Plus size={14} />
+                    <span>Yeni Çözüm Ekle</span>
+                  </button>
+                </div>
                 {(draft.pages.solutions.items || []).map((item, idx) => (
                   <div key={item.id} className="info-box" style={{ marginBottom: '1rem' }}>
-                    <h4 style={{ marginBottom: '0.75rem' }}>Çözüm #{idx + 1}: {item.title?.tr}</h4>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+                      <h4 style={{ margin: 0 }}>Çözüm #{idx + 1}: {item.title?.tr}</h4>
+                      <button
+                        type="button"
+                        className="btn btn-danger btn-sm"
+                        onClick={() => {
+                          const next = (draft.pages.solutions.items || []).filter((_, i) => i !== idx);
+                          updatePageField('solutions', 'items', next);
+                        }}
+                      >
+                        <Trash2 size={14} />
+                        <span>Çözümü Sil</span>
+                      </button>
+                    </div>
+                    <div className="form-group">
+                      <label>Çözüm Fotoğrafı URL veya Dosyadan Yükle</label>
+                      <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', alignItems: 'center' }}>
+                        <input
+                          className="form-control"
+                          style={{ flex: 1, minWidth: '220px' }}
+                          value={item.image || ''}
+                          onChange={(e) => {
+                            const next = [...draft.pages.solutions.items];
+                            next[idx] = { ...next[idx], image: e.target.value };
+                            updatePageField('solutions', 'items', next);
+                          }}
+                        />
+                        <label className="file-upload-btn">
+                          <Upload size={14} />
+                          <span>Görsel Yükle</span>
+                          <input
+                            type="file"
+                            accept="image/*"
+                            style={{ display: 'none' }}
+                            onChange={async (e) => {
+                              const f = e.target.files?.[0];
+                              if (f) {
+                                const dataUrl = await fileToDataUrl(f);
+                                const next = [...draft.pages.solutions.items];
+                                next[idx] = { ...next[idx], image: dataUrl };
+                                updatePageField('solutions', 'items', next);
+                              }
+                            }}
+                          />
+                        </label>
+                      </div>
+                    </div>
+                    <BilingualInput
+                      label="Etiket"
+                      value={item.tag}
+                      onChange={(v) => {
+                        const next = [...draft.pages.solutions.items];
+                        next[idx] = { ...next[idx], tag: v };
+                        updatePageField('solutions', 'items', next);
+                      }}
+                    />
                     <BilingualInput
                       label="Başlık"
                       value={item.title}
@@ -770,6 +977,17 @@ export default function AdminPage({ cms, onCmsSaved }) {
                         next[idx] = { ...next[idx], title: v };
                         updatePageField('solutions', 'items', next);
                       }}
+                    />
+                    <BilingualInput
+                      label="Kısa Özet (Anasayfa Kartı)"
+                      value={item.summary}
+                      onChange={(v) => {
+                        const next = [...draft.pages.solutions.items];
+                        next[idx] = { ...next[idx], summary: v };
+                        updatePageField('solutions', 'items', next);
+                      }}
+                      textarea
+                      rows={2}
                     />
                     <BilingualInput
                       label="Detaylı Açıklama"
@@ -781,6 +999,26 @@ export default function AdminPage({ cms, onCmsSaved }) {
                       }}
                       textarea
                       rows={4}
+                    />
+                    <BilingualInput
+                      label="Özellik Maddeleri (her satır bir madde)"
+                      value={{
+                        tr: (item.features?.tr || []).join('\n'),
+                        en: (item.features?.en || []).join('\n')
+                      }}
+                      onChange={(v) => {
+                        const next = [...draft.pages.solutions.items];
+                        next[idx] = {
+                          ...next[idx],
+                          features: {
+                            tr: v.tr.split('\n').map((s) => s.trim()).filter(Boolean),
+                            en: v.en.split('\n').map((s) => s.trim()).filter(Boolean)
+                          }
+                        };
+                        updatePageField('solutions', 'items', next);
+                      }}
+                      textarea
+                      rows={3}
                     />
                   </div>
                 ))}
@@ -799,19 +1037,90 @@ export default function AdminPage({ cms, onCmsSaved }) {
                   value={draft.pages.team.subtitle}
                   onChange={(v) => updatePageField('team', 'subtitle', v)}
                 />
+                <div style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: '1rem' }}>
+                  <button
+                    type="button"
+                    className="btn btn-primary btn-sm"
+                    onClick={() => {
+                      const next = [
+                        ...(draft.pages.team.members || []),
+                        {
+                          id: 'team-' + Date.now(),
+                          image: './images/team-1.jpg',
+                          name: 'Yeni Ekip Üyesi',
+                          role: { tr: 'Uzman', en: 'Specialist' },
+                          specialty: { tr: 'Uzmanlık Alanı', en: 'Specialty' },
+                          bio: { tr: 'Kısa biyografi...', en: 'Short bio...' }
+                        }
+                      ];
+                      updatePageField('team', 'members', next);
+                    }}
+                  >
+                    <Plus size={14} />
+                    <span>Yeni Ekip Üyesi Ekle</span>
+                  </button>
+                </div>
                 {(draft.pages.team.members || []).map((mem, idx) => (
                   <div key={mem.id} className="info-box" style={{ marginBottom: '1rem' }}>
-                    <div className="form-group">
-                      <label>Ad Soyad</label>
-                      <input
-                        className="form-control"
-                        value={mem.name}
-                        onChange={(e) => {
-                          const next = [...draft.pages.team.members];
-                          next[idx] = { ...next[idx], name: e.target.value };
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.6rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+                      <h4 style={{ margin: 0 }}>Üye #{idx + 1}: {mem.name}</h4>
+                      <button
+                        type="button"
+                        className="btn btn-danger btn-sm"
+                        onClick={() => {
+                          const next = (draft.pages.team.members || []).filter((_, i) => i !== idx);
                           updatePageField('team', 'members', next);
                         }}
-                      />
+                      >
+                        <Trash2 size={14} />
+                        <span>Üyeyi Sil</span>
+                      </button>
+                    </div>
+                    <div className="form-grid">
+                      <div className="form-group">
+                        <label>Ad Soyad</label>
+                        <input
+                          className="form-control"
+                          value={mem.name}
+                          onChange={(e) => {
+                            const next = [...draft.pages.team.members];
+                            next[idx] = { ...next[idx], name: e.target.value };
+                            updatePageField('team', 'members', next);
+                          }}
+                        />
+                      </div>
+                      <div className="form-group">
+                        <label>Fotoğraf URL veya Dosyadan Yükle</label>
+                        <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
+                          <input
+                            className="form-control"
+                            value={mem.image || ''}
+                            onChange={(e) => {
+                              const next = [...draft.pages.team.members];
+                              next[idx] = { ...next[idx], image: e.target.value };
+                              updatePageField('team', 'members', next);
+                            }}
+                          />
+                          <label className="file-upload-btn" style={{ whiteSpace: 'nowrap' }}>
+                            <Upload size={14} />
+                            <span>Yükle</span>
+                            <input
+                              type="file"
+                              accept="image/*"
+                              style={{ display: 'none' }}
+                              onChange={async (e) => {
+                                const f = e.target.files?.[0];
+                                if (f) {
+                                  const dataUrl = await fileToDataUrl(f);
+                                  const next = [...draft.pages.team.members];
+                                  next[idx] = { ...next[idx], image: dataUrl };
+                                  updatePageField('team', 'members', next);
+                                }
+                              }}
+                            />
+                          </label>
+                        </div>
+                      </div>
                     </div>
                     <BilingualInput
                       label="Unvan / Görev"
@@ -819,6 +1128,15 @@ export default function AdminPage({ cms, onCmsSaved }) {
                       onChange={(v) => {
                         const next = [...draft.pages.team.members];
                         next[idx] = { ...next[idx], role: v };
+                        updatePageField('team', 'members', next);
+                      }}
+                    />
+                    <BilingualInput
+                      label="Uzmanlık Etiketi"
+                      value={mem.specialty}
+                      onChange={(v) => {
+                        const next = [...draft.pages.team.members];
+                        next[idx] = { ...next[idx], specialty: v };
                         updatePageField('team', 'members', next);
                       }}
                     />
@@ -1039,7 +1357,7 @@ export default function AdminPage({ cms, onCmsSaved }) {
               <div className="admin-item-row" key={item.id}>
                 <div className="admin-thumb-info">
                   <img
-                    src={item.type === 'video' ? item.poster || './images/hero-clinic.png' : item.url}
+                    src={item.type === 'video' ? item.poster || './images/hero-clinic.jpg' : item.url}
                     alt={item.title?.tr}
                   />
                   <div style={{ minWidth: 0 }}>

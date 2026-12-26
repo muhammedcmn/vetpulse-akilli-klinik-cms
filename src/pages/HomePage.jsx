@@ -52,7 +52,7 @@ export default function HomePage({ cms, lang }) {
 
           <div className="hero-media">
             <div className="hero-image-frame">
-              <img src={home.heroImage || './images/hero-clinic.png'} alt={home.heroTitle?.[lang]} />
+              <img src={home.heroImage || './images/hero-clinic.jpg'} alt={home.heroTitle?.[lang]} />
             </div>
             <div className="hero-floating-card">
               <span className="pulse-dot" />
@@ -75,7 +75,7 @@ export default function HomePage({ cms, lang }) {
         <div className="container split-grid">
           <div className="media-rounded">
             <img
-              src={pages.corporate?.image || './images/corporate-facility.png'}
+              src={pages.corporate?.image || './images/corporate-facility.jpg'}
               alt={home.aboutTitle?.[lang]}
             />
           </div>

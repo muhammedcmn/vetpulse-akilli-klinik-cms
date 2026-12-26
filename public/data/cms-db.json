@@ -1,0 +1,944 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-26T12:00:00.000Z",
+  "settings": {
+    "brandName": "VetPulse",
+    "brandSub": {
+      "tr": "Akıllı Veteriner Kliniği Sistemleri",
+      "en": "Smart Veterinary Clinic Systems"
+    },
+    "slogan": {
+      "tr": "Patili Dostlar İçin Akıllı Klinik Teknolojileri",
+      "en": "Smart Clinic Technologies for Companion Animals"
+    },
+    "phone": "+90 (212) 285 00 66",
+    "emergencyPhone": "+90 (850) 305 66 24",
+    "email": "info@vetpulseklinik.com",
+    "address": {
+      "tr": "İTÜ ARI Teknokent, Reşitpaşa Mah. Katar Cad. No:4 İç Kapı No:206, 34467 Sarıyer / İstanbul",
+      "en": "ITU ARI Teknokent, Resitpasa Dist. Katar St. No:4 Suite 206, 34467 Sariyer / Istanbul, Turkiye"
+    },
+    "hours": {
+      "tr": "Pazartesi – Cumartesi: 08:30 – 20:00 · Acil Telemetri İzleme: 7/24",
+      "en": "Monday – Saturday: 08:30 – 20:00 · Emergency Telemetry Monitoring: 24/7"
+    },
+    "mapsEmbedUrl": "https://maps.google.com/maps?q=ITU%20ARI%20Teknokent%20Maslak%20Istanbul&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    "promoVideo": {
+      "type": "local",
+      "url": "./videos/vetpulse-promo.webm",
+      "poster": "./images/hero-clinic.png",
+      "title": {
+        "tr": "VetPulse Akıllı Veteriner Kliniği Sistem Tanıtımı",
+        "en": "VetPulse Smart Veterinary Clinic System Overview"
+      },
+      "description": {
+        "tr": "Canlı EKG telemetrisi, yoğun bakım oksijen otomasyonu ve akıllı soğuk zincir güvenliğini tek panelden yöneten VetPulse ekosistemini keşfedin.",
+        "en": "Explore the VetPulse ecosystem unifying live ECG telemetry, ICU oxygen automation, and smart cold-chain vaccine safety in a single dashboard."
+      }
+    },
+    "footerAbout": {
+      "tr": "VetPulse, veteriner klinikleri için IoT biyometrik sensörler, yoğun bakım otomasyonu, soğuk zincir güvenliği ve yapay zekâ destekli erken uyarı yazılımları geliştiren yerli bir sağlık teknolojisi markasıdır.",
+      "en": "VetPulse is a veterinary health-tech brand building IoT biometric sensors, ICU automation, cold-chain safety systems, and AI-assisted early warning software for modern clinics."
+    },
+    "copyright": {
+      "tr": "© 2026 VetPulse Akıllı Veteriner Kliniği Sistemleri. Tüm hakları saklıdır.",
+      "en": "© 2026 VetPulse Smart Veterinary Clinic Systems. All rights reserved."
+    }
+  },
+  "pages": {
+    "home": {
+      "heroBadge": {
+        "tr": "Akıllı Klinik · Veteriner IoT Ekosistemi",
+        "en": "Smart Clinic · Veterinary IoT Ecosystem"
+      },
+      "heroTitle": {
+        "tr": "Patili Dostlar İçin Akıllı Klinik Teknolojileri",
+        "en": "Smart Clinic Technologies for Companion Animals"
+      },
+      "heroSubtitle": {
+        "tr": "VetPulse; gerçek zamanlı vital izleme sensörleri, otomatik yoğun bakım kabinleri, soğuk zincir aşı takibi ve mobil hasta sahibi uygulamasıyla veteriner kliniklerinde dijital dönüşümü başlatır.",
+        "en": "VetPulse leads digital transformation in veterinary clinics with real-time vital monitoring sensors, automated ICU incubators, cold-chain vaccine tracking, and a mobile pet-owner app."
+      },
+      "heroCtaPrimary": {
+        "tr": "Çözümleri İncele",
+        "en": "Explore Solutions"
+      },
+      "heroCtaSecondary": {
+        "tr": "İletişime Geç",
+        "en": "Contact Us"
+      },
+      "heroImage": "./images/hero-clinic.png",
+      "stats": [
+        {
+          "value": "42+",
+          "label": {
+            "tr": "Aktif Akıllı Klinik",
+            "en": "Active Smart Clinics"
+          }
+        },
+        {
+          "value": "7/24",
+          "label": {
+            "tr": "Kesintisiz Vital Takip",
+            "en": "Continuous Vital Monitoring"
+          }
+        },
+        {
+          "value": "%99.9",
+          "label": {
+            "tr": "Soğuk Zincir Güvenliği",
+            "en": "Cold-Chain Reliability"
+          }
+        },
+        {
+          "value": "< 3 sn",
+          "label": {
+            "tr": "Kritik Alarm İletimi",
+            "en": "Critical Alert Latency"
+          }
+        }
+      ],
+      "aboutTag": {
+        "tr": "Hakkımızda",
+        "en": "About Us"
+      },
+      "aboutTitle": {
+        "tr": "Veteriner Hekimliğin Şefkati ile IoT Mühendisliğinin Gücünü Birleştiriyoruz",
+        "en": "Combining Veterinary Compassion with Precision IoT Engineering"
+      },
+      "aboutExcerpt": {
+        "tr": "VetPulse, klinik içi hata payını azaltmak, yoğun bakımdaki patili hastaların yaşam bulgularını saniye saniye izlemek ve hasta sahiplerine şeffaf bir tedavi süreci sunmak amacıyla İstanbul'da kuruldu. Kablosuz biyometrik tasma sensörlerinden HEPA destekli akıllı oksijen kabinlerine kadar tüm altyapımız tek bir Türkçe ve İngilizce yönetim ekranında konuşur.",
+        "en": "Founded in Istanbul, VetPulse minimizes clinical margin of error, monitors intensive-care patients second by second, and gives pet owners transparent recovery updates. From wireless biometric collar sensors to HEPA-filtered smart oxygen chambers, our entire infrastructure integrates into a single bilingual clinical dashboard."
+      },
+      "aboutHighlights": {
+        "tr": [
+          "Gerçek zamanlı nabız, solunum ve vücut ısısı telemetrisi",
+          "Aşı dolapları için RFID ve çift problu soğuk zincir güvenliği",
+          "UV-C ameliyathane sterilizasyonu ve akıllı havalandırma senaryoları"
+        ],
+        "en": [
+          "Real-time heart rate, respiration, and body temperature telemetry",
+          "RFID and dual-probe cold-chain protection for vaccine refrigerators",
+          "Automated UV-C operating room sterilization and smart ventilation"
+        ]
+      },
+      "solutionsTitle": {
+        "tr": "Akıllı Klinik Çözümlerimiz",
+        "en": "Our Smart Clinic Solutions"
+      },
+      "solutionsSubtitle": {
+        "tr": "Otomasyon senaryoları, biyometrik sensörler, mobil uygulama ve yapay zekâ destekli erken uyarı modüllerimizle tanışın.",
+        "en": "Discover our automation scenarios, biometric sensors, mobile application, and AI-assisted early warning modules."
+      },
+      "videoTitle": {
+        "tr": "VetPulse Sistem Tanıtım Videosu",
+        "en": "VetPulse System Overview Video"
+      },
+      "videoSubtitle": {
+        "tr": "Akıllı veteriner kliniği sensör ağımızın, yoğun bakım otomasyonunun ve canlı hasta takip panelinin nasıl çalıştığını izleyin.",
+        "en": "Watch how our smart veterinary sensor network, ICU automation, and live patient monitoring dashboard operate together."
+      },
+      "galleryTitle": {
+        "tr": "Klinik ve Teknoloji Galerisinden Kareler",
+        "en": "Highlights from Our Clinic & Tech Gallery"
+      },
+      "gallerySubtitle": {
+        "tr": "Gerçek saha kurulumlarımızdan, akıllı ameliyathane ve sensör donanımlarımızdan örnek görüntüler.",
+        "en": "Sample visuals from our field installations, smart operating rooms, and sensor hardware."
+      },
+      "contactTitle": {
+        "tr": "Kliniğinizi Akıllı Hale Getirmeye Hazır mısınız?",
+        "en": "Ready to Upgrade Your Veterinary Clinic?"
+      },
+      "contactSubtitle": {
+        "tr": "Keşif, demo kurulumu ve sensör altyapı danışmanlığı için uzman ekibimizle hemen iletişime geçin.",
+        "en": "Contact our specialist team for a site survey, live demo setup, and sensor infrastructure consultation."
+      }
+    },
+    "corporate": {
+      "title": {
+        "tr": "Kurumsal",
+        "en": "Corporate"
+      },
+      "subtitle": {
+        "tr": "Veteriner sağlığında ölçülebilir, güvenilir ve sürdürülebilir dijital klinik altyapısı",
+        "en": "Measurable, reliable, and sustainable digital clinic infrastructure for veterinary medicine"
+      },
+      "image": "./images/corporate-facility.png",
+      "introTitle": {
+        "tr": "Biz Kimiz? VetPulse Teknolojisi",
+        "en": "Who We Are: The VetPulse Story"
+      },
+      "introParagraphs": {
+        "tr": [
+          "VetPulse, 2022 yılında veteriner hekimler, biyomedikal mühendisleri ve gömülü IoT yazılım geliştiricileri tarafından İTÜ ARI Teknokent bünyesinde kurulan bir akıllı klinik teknolojileri girişimidir. Geleneksel veteriner kliniklerinde elle tutulan hasta takip formlarının, düzensiz sıcaklık kontrollerinin ve gece nöbetlerinde gözden kaçabilen ani vital değişimlerin yarattığı riskleri ortadan kaldırmayı hedefliyoruz.",
+          "Geliştirdiğimiz modüler mimari; mevcut klinik odalarına kırma-dökme işlemi gerektirmeden kablosuz sensör ağlarıyla kurulabilir. Yoğun bakım kabinlerinden aşı ve biyolojik örnek dolaplarına, ameliyathane hava kalitesi yönetiminden mobil hasta sahibi bilgilendirme ekranlarına kadar her bileşen merkezi VetPulse bulut veya yerel sunucu paneline şifreli olarak bağlanır.",
+          "Bugün Türkiye'nin önde gelen 40'tan fazla veteriner tıp merkezi, hayvan hastanesi ve araştırma laboratuvarı; hasta güvenliğini artırmak, enerji tüketimini optimize etmek ve klinik operasyonlarında tam izlenebilirlik sağlamak için VetPulse altyapısına güvenmektedir."
+        ],
+        "en": [
+          "VetPulse is a smart clinic technology company founded in 2022 at ITU ARI Teknokent by veterinarians, biomedical engineers, and embedded IoT developers. We set out to eliminate the risks of handwritten patient charts, manual refrigerator checks, and sudden overnight vital shifts that traditional veterinary clinics face.",
+          "Our modular architecture deploys wirelessly inside existing clinic rooms without structural renovation. From intensive care incubators and vaccine cold-storage units to operating room air-quality controllers and mobile pet-owner dashboards, every node communicates securely with the central VetPulse platform.",
+          "Today, more than 40 leading veterinary medical centers, animal hospitals, and research labs across Turkiye rely on VetPulse to raise patient safety, optimize energy efficiency, and maintain complete operational traceability."
+        ]
+      },
+      "missionTitle": {
+        "tr": "Misyonumuz",
+        "en": "Our Mission"
+      },
+      "missionText": {
+        "tr": "Her ölçekteki veteriner kliniğine erişilebilir, yerli mühendislik ürünü IoT ve otomasyon teknolojileri sunarak patili hastaların yaşam kalitesini yükseltmek ve hekimlerin karar süreçlerini gerçek zamanlı verilerle güçlendirmek.",
+        "en": "To improve companion animal outcomes by equipping veterinary clinics of every size with accessible, reliable IoT and automation technologies that empower veterinarians with real-time clinical data."
+      },
+      "visionTitle": {
+        "tr": "Vizyonumuz",
+        "en": "Our Vision"
+      },
+      "visionText": {
+        "tr": "Avrupa ve Orta Doğu bölgesinde akıllı veteriner kliniği standartlarını belirleyen, yapay zekâ destekli koruyucu hekimlik ekosisteminin öncü teknoloji markası olmak.",
+        "en": "To become the benchmark technology brand defining smart veterinary clinic standards and AI-assisted preventive care ecosystems across Europe and the Middle East."
+      },
+      "tableTitle": {
+        "tr": "Kullanılan Cihaz ve Teknolojiler",
+        "en": "Devices and Technologies Used"
+      },
+      "tableSubtitle": {
+        "tr": "VetPulse akıllı veteriner kliniklerinde aktif olarak görev yapan sertifikalı donanım ve iletişim protokolleri.",
+        "en": "Certified hardware and communication protocols actively deployed across VetPulse smart veterinary clinics."
+      },
+      "tableHeaders": {
+        "tr": [
+          "Cihaz / Sensör Adı",
+          "Protokol & Teknik Özellik",
+          "Klinik Kullanım Alanı",
+          "Ölçüm Hassasiyeti"
+        ],
+        "en": [
+          "Device / Sensor Name",
+          "Protocol & Specifications",
+          "Clinical Application",
+          "Accuracy / Tolerance"
+        ]
+      },
+      "devices": [
+        {
+          "name": {
+            "tr": "VetBand Pro Biyometrik Tasma",
+            "en": "VetBand Pro Biometric Collar"
+          },
+          "protocol": {
+            "tr": "BLE 5.3 + MQTT, PPG / İvmeölçer, IP67",
+            "en": "BLE 5.3 + MQTT, PPG / Accelerometer, IP67"
+          },
+          "usage": {
+            "tr": "Nabız, solunum hızı, deri sıcaklığı ve hareket takibi",
+            "en": "Heart rate, respiration, skin temperature, and activity tracking"
+          },
+          "accuracy": {
+            "tr": "±1 BPM / ±0.1 °C",
+            "en": "±1 BPM / ±0.1 °C"
+          }
+        },
+        {
+          "name": {
+            "tr": "SmartICU-O2 Akıllı Yoğun Bakım Kabini",
+            "en": "SmartICU-O2 Smart Incubator"
+          },
+          "protocol": {
+            "tr": "Modbus TCP / Wi-Fi, HEPA H14, O₂ Kontrolü",
+            "en": "Modbus TCP / Wi-Fi, HEPA H14, O₂ Control"
+          },
+          "usage": {
+            "tr": "Kritik hastalar için otomatik ısı, nem ve oksijen regülasyonu",
+            "en": "Automated heat, humidity, and oxygen regulation for critical patients"
+          },
+          "accuracy": {
+            "tr": "±0.2 °C / ±%1 O₂",
+            "en": "±0.2 °C / ±1% O₂"
+          }
+        },
+        {
+          "name": {
+            "tr": "CryoGuard RFID Aşı Dolabı Modülü",
+            "en": "CryoGuard RFID Vaccine Monitor"
+          },
+          "protocol": {
+            "tr": "LoRaWAN 868 MHz, Çift NTC Prob + Kapı Kontağı",
+            "en": "LoRaWAN 868 MHz, Dual NTC Probe + Door Sensor"
+          },
+          "usage": {
+            "tr": "Soğuk zincir aşı/serum izleme ve son kullanma takibi",
+            "en": "Cold-chain vaccine/serum monitoring and expiry tracking"
+          },
+          "accuracy": {
+            "tr": "±0.05 °C (2–8 °C aralığı)",
+            "en": "±0.05 °C (2–8 °C range)"
+          }
+        },
+        {
+          "name": {
+            "tr": "AeroVet CO₂ & VOC Hava Kalitesi Ünitesi",
+            "en": "AeroVet CO₂ & VOC Air Quality Node"
+          },
+          "protocol": {
+            "tr": "Zigbee 3.0, NDIR CO₂, PM2.5, Anestezik Gaz Algılama",
+            "en": "Zigbee 3.0, NDIR CO₂, PM2.5, Anesthetic Gas Detection"
+          },
+          "usage": {
+            "tr": "Ameliyathane ve muayene odası akıllı havalandırma kontrolü",
+            "en": "Smart ventilation control for operating and exam rooms"
+          },
+          "accuracy": {
+            "tr": "±30 ppm CO₂",
+            "en": "±30 ppm CO₂"
+          }
+        },
+        {
+          "name": {
+            "tr": "UVC-Pulse Sterilizasyon Robotu & Röle",
+            "en": "UVC-Pulse Sterilization Controller"
+          },
+          "protocol": {
+            "tr": "Ethernet PoE, PIR Güvenlik Kilidi, 254 nm UV-C",
+            "en": "Ethernet PoE, PIR Safety Interlock, 254 nm UV-C"
+          },
+          "usage": {
+            "tr": "Operasyon sonrası insansız otomatik oda dezenfeksiyonu",
+            "en": "Unoccupied automated post-surgery room disinfection"
+          },
+          "accuracy": {
+            "tr": "%99.94 patojen azaltma",
+            "en": "99.94% pathogen reduction"
+          }
+        },
+        {
+          "name": {
+            "tr": "VetEdge Yerel AI Ağ Geçidi (Gateway)",
+            "en": "VetEdge Local AI Gateway"
+          },
+          "protocol": {
+            "tr": "TLS 1.3 Şifreleme, Yedek LiFePO4 Batarya, 4G Failover",
+            "en": "TLS 1.3 Encryption, Backup LiFePO4 Battery, 4G Failover"
+          },
+          "usage": {
+            "tr": "İnternet kesintisinde yerel alarm ve anomali tespiti",
+            "en": "Local alarming and anomaly detection during network outages"
+          },
+          "accuracy": {
+            "tr": "%99.98 çalışma süresi",
+            "en": "99.98% uptime"
+          }
+        }
+      ],
+      "orderedListTitle": {
+        "tr": "Akıllı Klinik Kurulum ve Entegrasyon Adımları",
+        "en": "Smart Clinic Installation and Integration Steps"
+      },
+      "orderedList": {
+        "tr": [
+          "Klinik Keşif ve İhtiyaç Analizi: Oda sayısı, yoğun bakım kapasitesi ve aşı dolabı envanterinin çıkarılması.",
+          "Sensör Ağ Topolojisi Tasarımı: BLE, Zigbee ve LoRaWAN kapsama haritalarının oluşturulması ve kör noktaların giderilmesi.",
+          "Donanım Montajı ve Kalibrasyon: Kablosuz sensörlerin klinik akışını durdurmadan kurulması ve referans cihazlarla doğrulanması.",
+          "VetPulse Panel & Mobil Uygulama Eğitimi: Veteriner hekimlere ve teknikerlere alarm eşiği yönetimi ile raporlama eğitimi verilmesi.",
+          "7/24 Uzaktan İzleme ve Periyodik Bakım: Yıllık kalibrasyon sertifikasyonu, yazılım güncellemeleri ve teknik destek hizmeti."
+        ],
+        "en": [
+          "Clinic Site Survey & Assessment: Mapping exam rooms, ICU cage capacity, and cold-storage inventory.",
+          "Sensor Network Topology Design: Planning BLE, Zigbee, and LoRaWAN coverage maps to eliminate dead zones.",
+          "Hardware Installation & Calibration: Deploying wireless nodes without disrupting daily care and validating accuracy.",
+          "VetPulse Dashboard & App Training: Training veterinarians and technicians on alert thresholds and patient reports.",
+          "24/7 Remote Monitoring & Maintenance: Annual calibration certificates, OTA software updates, and technical support."
+        ]
+      },
+      "unorderedListTitle": {
+        "tr": "Sistemimizin Sağladığı Klinik Avantajlar ve Standartlar",
+        "en": "Clinical Advantages and Standards of Our System"
+      },
+      "unorderedList": {
+        "tr": [
+          "Erken müdahale sayesinde yoğun bakım kritik vakalarında %38 daha hızlı hekim aksiyonu",
+          "ISO/IEC 27001 uyumlu uçtan uca şifrelenmiş hasta ve klinik veri güvenliği",
+          "Otomatik iklimlendirme ve UV-C zamanlama senaryoları ile ortalama %24 enerji tasarrufu",
+          "Kâğıtsız, tarih damgalı dijital soğuk zincir ve sterilizasyon denetim kayıtları",
+          "Elektrik ve internet kesintilerinde bile aktif kalan yedek bataryalı ve 4G destekli yerel alarm altyapısı"
+        ],
+        "en": [
+          "38% faster veterinary response times for critical ICU events via early warnings",
+          "ISO/IEC 27001 aligned end-to-end encrypted patient and clinic data security",
+          "Average 24% energy savings through smart HVAC and scheduled UV-C automation",
+          "Paperless, timestamped digital audit logs for cold-chain and sterilization compliance",
+          "Battery-backed local alarming with automatic 4G failover during power or internet outages"
+        ]
+      }
+    },
+    "solutions": {
+      "title": {
+        "tr": "Çözümlerimiz",
+        "en": "Solutions"
+      },
+      "subtitle": {
+        "tr": "Otomasyon senaryoları, biyometrik ve çevresel sensörler, mobil uygulama ve yapay zekâ destekli klinik yönetim araçları",
+        "en": "Automation scenarios, biometric & environmental sensors, mobile applications, and AI-powered clinical tools"
+      },
+      "items": [
+        {
+          "id": "sol-automation",
+          "image": "./images/solution-automation.png",
+          "tag": {
+            "tr": "Otomasyon Senaryoları",
+            "en": "Automation Scenarios"
+          },
+          "title": {
+            "tr": "Akıllı Klinik Otomasyon Senaryoları",
+            "en": "Smart Clinic Automation Scenarios"
+          },
+          "summary": {
+            "tr": "Yoğun bakım kabini iklimlendirme, UV-C sterilizasyon ve soğuk zincir aşı dolabı koruması tek senaryo motorunda.",
+            "en": "Automated ICU microclimate, UV-C sterilization, and vaccine cold-chain protection driven by a single rule engine."
+          },
+          "description": {
+            "tr": "VetPulse otomasyon motoru, klinik odalarının türüne ve hastanın durumuna göre sıcaklık, nem, oksijen seviyesi, aydınlatma ve sterilizasyon döngülerini kendi kendine yönetir. Örneğin bir operasyon sona erdiğinde ve PIR hareket sensörü odanın boşaldığını doğruladığında sistem negatif basınçlı havalandırmayı yükseltir, 254 nm UV-C sterilizasyon döngüsünü başlatır ve kapı üzerindeki LED uyarı ışığını kırmızıya çevirir. Yoğun bakım kabinlerinde ise hastanın vücut ısısı düştüğünde ısıtma pedleri kademeli olarak devreye girer; oksijen konsantrasyonu belirlenen eşikten saptığında hem yerel sesli uyarı hem de nöbetçi hekimin mobil cihazına anlık bildirim gönderilir.",
+            "en": "The VetPulse automation engine autonomously controls temperature, humidity, oxygen concentration, circadian lighting, and disinfection cycles according to each room's function and patient condition. When a surgery ends and PIR occupancy sensors verify the room is empty, the system ramps up negative-pressure exhaust, triggers the 254 nm UV-C sterilization cycle, and switches the door indicator to red. Inside smart ICU incubators, warming pads respond smoothly to drops in patient body temperature while oxygen deviations trigger instant local beacons and push alerts to the on-call veterinarian."
+          },
+          "features": {
+            "tr": [
+              "Otomatik UV-C ameliyathane sterilizasyon kilidi",
+              "Tür ve yaşa özel yoğun bakım oksijen/ısı profilleri",
+              "2–8 °C soğuk zincir sapmalarında anlık acil uyarı"
+            ],
+            "en": [
+              "Safety-interlocked automated UV-C operating room cycles",
+              "Species- and age-specific ICU oxygen and thermal profiles",
+              "Instant escalation alerts for 2–8 °C cold-chain drifts"
+            ]
+          }
+        },
+        {
+          "id": "sol-sensors",
+          "image": "./images/solution-sensors.png",
+          "tag": {
+            "tr": "IoT Sensör Sistemleri",
+            "en": "IoT Sensor Systems"
+          },
+          "title": {
+            "tr": "Biyometrik ve Çevresel IoT Sensör Sistemleri",
+            "en": "Biometric and Environmental IoT Sensors"
+          },
+          "summary": {
+            "tr": "Kedi ve köpekler için ultra hafif kablosuz vital tasma sensörleri ile klinik odalarına özel çevresel algılayıcılar.",
+            "en": "Ultra-lightweight wireless vital collars for dogs and cats paired with environmental clinic room sensors."
+          },
+          "description": {
+            "tr": "Kablo karmaşası hastalar için stres ve dolaşma riski yaratırken, VetBand Pro kablosuz biyometrik sensörümüz kedi ve köpeklerin konforunu bozmadan nabız, solunum hızı, deri ısısı ve huzursuzluk indeksini saniyelik aralıklarla ölçer. Buna paralel olarak klinik genelindeki çevresel sensör düğümlerimiz CO₂ yoğunluğunu, uçucu organik bileşikleri (VOC), anestezik gaz kaçaklarını ve partikül madde (PM2.5) seviyesini sürekli analiz eder. Uzun pil ömrü ve IP67 suya dayanıklı gövdesi sayesinde sensörlerimiz zorlu klinik temizlik ve dezenfeksiyon rutinlerine tam uyum sağlar.",
+            "en": "Tangled wired leads create stress and entanglement risks for recovering animals. Our VetBand Pro wireless biometric collar continuously captures heart rate, respiration rate, skin temperature, and restlessness index without restricting comfort. Alongside it, room-level environmental nodes track CO₂, volatile organic compounds (VOCs), anesthetic gas traces, and PM2.5 particulates in real time. Long battery life and IP67 water-resistant enclosures ensure every sensor survives rigorous daily clinic sanitation."
+          },
+          "features": {
+            "tr": [
+              "Saniyelik nabız, solunum ve sıcaklık telemetrisi",
+              "Anestezik gaz ve CO₂/PM2.5 ortam izleme",
+              "IP67 yıkanabilir ve darbeye dayanıklı sensör gövdesi"
+            ],
+            "en": [
+              "Per-second pulse, respiration, and temperature telemetry",
+              "Anesthetic gas and CO₂/PM2.5 ambient air tracking",
+              "IP67 washable, impact-resistant medical enclosures"
+            ]
+          }
+        },
+        {
+          "id": "sol-app",
+          "image": "./images/solution-app.png",
+          "tag": {
+            "tr": "Mobil & Web Uygulama",
+            "en": "Mobile & Web App"
+          },
+          "title": {
+            "tr": "VetPulse Klinik & Hasta Sahibi Uygulaması",
+            "en": "VetPulse Clinic & Pet Owner Application"
+          },
+          "summary": {
+            "tr": "Hekimler için canlı çoklu hasta ekranı, hasta sahipleri için şeffaf tedavi, aşı ve iyileşme takip deneyimi.",
+            "en": "A live multi-patient command tablet for vets and a transparent recovery & vaccine app for pet owners."
+          },
+          "description": {
+            "tr": "VetPulse uygulaması klinik içi ekip ile hasta sahipleri arasındaki iletişim köprüsünü modernleştirir. Veteriner hekimler tablet veya masaüstü ekranından tüm yatan hastaların anlık EKG eğrilerini, ilaç uygulama saatlerini ve laboratuvar sonuçlarını tek dokunuşla yönetirken, hasta sahipleri özel mobil hesaplarından patili dostlarının yoğun bakım durum özetini, beslenme notlarını, dijital aşı takvimini ve yaklaşan kontrol randevularını güvenle takip edebilir. Böylece telefon trafiği azalırken klinik güveni ve müşteri memnuniyeti belirgin biçimde yükselir.",
+            "en": "The VetPulse application modernizes communication between clinical staff and pet families. Veterinarians monitor live ECG waveforms, medication schedules, and lab results across all hospitalized patients from a tablet or desktop console. Meanwhile, pet owners receive curated status updates, feeding logs, digital vaccination passports, and upcoming follow-up reminders in their mobile portal—reducing repetitive clinic phone calls while boosting transparency and trust."
+          },
+          "features": {
+            "tr": [
+              "Çoklu hasta vital kartları ve sesli/titreşimli nöbet alarmı",
+              "Hasta sahiplerine özel dijital aşı karnesi ve durum özeti",
+              "Çevrimdışı önbellek ve rol tabanlı hekim yetkilendirmesi"
+            ],
+            "en": [
+              "Multi-patient vital cards with instant on-call push alerts",
+              "Digital vaccination passport and pet recovery timeline",
+              "Offline cache and role-based veterinary staff permissions"
+            ]
+          }
+        },
+        {
+          "id": "sol-ai",
+          "image": "./images/solution-ai.png",
+          "tag": {
+            "tr": "Yapay Zekâ & Triyaj",
+            "en": "AI & Smart Triage"
+          },
+          "title": {
+            "tr": "Yapay Zekâ Destekli Erken Uyarı ve Triyaj",
+            "en": "AI-Assisted Early Warning & Triage"
+          },
+          "summary": {
+            "tr": "Geleneksel eşik alarmlarının ötesinde, tür bazlı anomali eğilimlerini dakikalar önceden yakalayan akıllı karar desteği.",
+            "en": "Predictive decision support moving beyond static thresholds to detect species-specific anomalies minutes earlier."
+          },
+          "description": {
+            "tr": "Klasik monitörler yalnızca değer sabit bir sınırı aştığında alarm verir; oysa klinik pratikte erken sinyaller küçük eğilim değişimlerinde gizlidir. VetPulse AI modülü, kedi ve köpek ırklarına özgü normal fizyolojik aralıkları baz alarak nabız değişkenliği, solunum ritmi ve vücut ısısındaki çok boyutlu sapmaları gerçek zamanlı analiz eder. Şok, sepsis veya solunum sıkıntısı riskini hekim ekranında yeşil, sarı ve kırmızı triyaj seviyeleriyle önceliklendirir; yanlış pozitif alarmları %45 oranında azaltarak ekibin odaklanmasını korur.",
+            "en": "Conventional monitors sound an alarm only after a vital crosses a rigid limit, yet early clinical deterioration shows up as subtle multi-parameter drift. The VetPulse AI engine analyzes heart-rate variability, respiratory rhythm, and thermal trends against breed-specific physiological baselines. It prioritizes shock, sepsis, or respiratory distress risk using clear green, amber, and red triage scores—cutting alarm fatigue by 45% so clinicians focus where it matters most."
+          },
+          "features": {
+            "tr": [
+              "Kedi ve köpek ırklarına özel adaptif baz değer modellemesi",
+              "Renk kodlu öncelikli triyaj ve vardiya devir özetleri",
+              "Yanlış alarm oranını azaltan akıllı gürültü filtreleme"
+            ],
+            "en": [
+              "Adaptive baseline modeling tuned for feline & canine breeds",
+              "Color-coded priority triage and shift handover summaries",
+              "Smart motion artifact filtering to prevent alarm fatigue"
+            ]
+          }
+        }
+      ]
+    },
+    "team": {
+      "title": {
+        "tr": "Ekibimiz",
+        "en": "Our Team"
+      },
+      "subtitle": {
+        "tr": "Veteriner hekimlik deneyimini IoT donanım mühendisliği ve yapay zekâ yazılımıyla buluşturan uzman kadromuz",
+        "en": "Our multidisciplinary specialists uniting clinical veterinary medicine, IoT hardware, and AI software engineering"
+      },
+      "members": [
+        {
+          "id": "team-1",
+          "image": "./images/team-1.png",
+          "name": "Dr. Selin Demirtaş",
+          "role": {
+            "tr": "Baş Veteriner Klinik Danışmanı & Kurucu Ortak",
+            "en": "Chief Veterinary Clinical Advisor & Co-Founder"
+          },
+          "specialty": {
+            "tr": "Küçük Hayvan Acil ve Yoğun Bakım",
+            "en": "Small Animal Emergency & Critical Care"
+          },
+          "bio": {
+            "tr": "İstanbul Üniversitesi Veteriner Fakültesi mezunu olan Dr. Selin Demirtaş, 12 yılı aşkın acil ve yoğun bakım tecrübesiyle VetPulse alarm algoritmalarının ve klinik otomasyon senaryolarının tıbbi doğrulamasını yönetmektedir.",
+            "en": "A graduate of Istanbul University Faculty of Veterinary Medicine, Dr. Selin Demirtas brings over 12 years of emergency and ICU experience, leading clinical validation for VetPulse alert protocols and automation workflows."
+          }
+        },
+        {
+          "id": "team-2",
+          "image": "./images/team-2.png",
+          "name": "Müh. Kerem Aksoy",
+          "role": {
+            "tr": "IoT ve Gömülü Sensör Sistemleri Lideri",
+            "en": "Lead IoT & Embedded Sensor Engineer"
+          },
+          "specialty": {
+            "tr": "Biyometrik Donanım · LoRaWAN & BLE",
+            "en": "Biometric Hardware · LoRaWAN & BLE"
+          },
+          "bio": {
+            "tr": "Elektronik ve haberleşme mühendisliği geçmişine sahip Kerem Aksoy, VetBand Pro kablosuz tasma sensörleri ile CryoGuard soğuk zincir modüllerinin düşük güç tüketimli PCB ve firmware tasarımını gerçekleştirmektedir.",
+            "en": "With a background in electronics and communications engineering, Kerem Aksoy designs the low-power PCB architecture and firmware behind VetBand Pro biometric collars and CryoGuard cold-chain monitors."
+          }
+        },
+        {
+          "id": "team-3",
+          "image": "./images/team-3.png",
+          "name": "Elif Kaya",
+          "role": {
+            "tr": "Akıllı Klinik Yazılım Mimarı",
+            "en": "Smart Clinic Software Architect"
+          },
+          "specialty": {
+            "tr": "Bulut Telemetri & Çift Dilli CMS",
+            "en": "Cloud Telemetry & Bilingual CMS"
+          },
+          "bio": {
+            "tr": "Dağıtık sistemler ve gerçek zamanlı web arayüzleri konusunda uzmanlaşan Elif Kaya, VetPulse hekim kontrol panelinin, hasta sahibi mobil portalının ve yüksek güvenlikli API altyapısının mimarisini yürütmektedir.",
+            "en": "Specializing in distributed systems and real-time clinical dashboards, Elif Kaya leads the architecture of the VetPulse clinician console, pet-owner mobile portal, and high-availability API layer."
+          }
+        },
+        {
+          "id": "team-4",
+          "image": "./images/team-4.png",
+          "name": "Burak Yılmaz",
+          "role": {
+            "tr": "Yapay Zekâ ve Biyomedikal Veri Bilimcisi",
+            "en": "AI & Biomedical Data Scientist"
+          },
+          "specialty": {
+            "tr": "Zaman Serisi Anomali Tespiti",
+            "en": "Time-Series Anomaly Detection"
+          },
+          "bio": {
+            "tr": "Biyomedikal sinyal işleme alanında yüksek lisans yapan Burak Yılmaz, kedi ve köpek vital eğrilerinde erken bozulma örüntülerini yakalayan yapay zekâ tabanlı triyaj modellerini geliştirmektedir.",
+            "en": "Holding a master's degree in biomedical signal processing, Burak Yilmaz develops the machine-learning triage models that identify subtle early vital deterioration in feline and canine patients."
+          }
+        }
+      ]
+    },
+    "gallery": {
+      "title": {
+        "tr": "Galeri",
+        "en": "Gallery"
+      },
+      "subtitle": {
+        "tr": "Akıllı veteriner kliniği kurulumlarımız, sensör donanımlarımız ve sistem tanıtım videomuz",
+        "en": "Our smart veterinary clinic installations, sensor hardware, and system overview video"
+      },
+      "items": [
+        {
+          "id": "gal-1",
+          "type": "image",
+          "url": "./images/hero-clinic.png",
+          "category": {
+            "tr": "Muayene & Vital",
+            "en": "Exam & Vitals"
+          },
+          "title": {
+            "tr": "Dijital Muayene Odası ve Canlı Monitörleme",
+            "en": "Digital Exam Room & Live Monitoring"
+          },
+          "description": {
+            "tr": "Veteriner hekim muayene sırasında kablosuz sensörden gelen nabız ve ısı verilerini duvar ekranından anlık izliyor.",
+            "en": "Veterinarian monitoring real-time pulse and temperature streams from a wireless sensor on the wall display."
+          }
+        },
+        {
+          "id": "gal-2",
+          "type": "image",
+          "url": "./images/corporate-facility.png",
+          "category": {
+            "tr": "Kontrol Merkezi",
+            "en": "Control Center"
+          },
+          "title": {
+            "tr": "Merkezi Klinik Telemetri İstasyonu",
+            "en": "Central Clinic Telemetry Station"
+          },
+          "description": {
+            "tr": "Tüm servis odalarının, yoğun bakım kabinlerinin ve hava kalitesi sensörlerinin tek noktadan izlendiği kontrol masası.",
+            "en": "Unified control desk tracking every clinic room, ICU incubator, and indoor air-quality sensor in real time."
+          }
+        },
+        {
+          "id": "gal-3",
+          "type": "image",
+          "url": "./images/solution-automation.png",
+          "category": {
+            "tr": "Yoğun Bakım",
+            "en": "ICU Automation"
+          },
+          "title": {
+            "tr": "SmartICU-O2 Otomatik Yoğun Bakım Kabini",
+            "en": "SmartICU-O2 Automated Incubator"
+          },
+          "description": {
+            "tr": "Kedi ve küçük ırk hastalar için sıcaklık, nem ve oksijen seviyesini otonom dengeleyen HEPA filtreli akıllı kabin.",
+            "en": "HEPA-filtered smart incubator autonomously balancing heat, humidity, and oxygen levels for critical feline care."
+          }
+        },
+        {
+          "id": "gal-4",
+          "type": "image",
+          "url": "./images/solution-sensors.png",
+          "category": {
+            "tr": "IoT Sensör",
+            "en": "IoT Sensor"
+          },
+          "title": {
+            "tr": "VetBand Pro Kablosuz Biyometrik Tasma",
+            "en": "VetBand Pro Wireless Biometric Collar"
+          },
+          "description": {
+            "tr": "Hafif ve suya dayanıklı gövdesiyle hasta konforunu bozmadan 7/24 hayati veri toplayan IoT sensör modülü.",
+            "en": "Lightweight waterproof IoT collar gathering continuous vital telemetry without sacrificing patient comfort."
+          }
+        },
+        {
+          "id": "gal-5",
+          "type": "image",
+          "url": "./images/gallery-5.png",
+          "category": {
+            "tr": "Sterilizasyon",
+            "en": "Sterilization"
+          },
+          "title": {
+            "tr": "UV-C Otomatik Sterilizasyonlu Ameliyathane",
+            "en": "UV-C Automated Operating Theater"
+          },
+          "description": {
+            "tr": "Ameliyat sonrası hareket sensörlü güvenlik kilidiyle çalışan akıllı UV-C ve negatif basınçlı dezenfeksiyon odası.",
+            "en": "Smart veterinary surgical suite equipped with motion-interlocked UV-C disinfection and negative-pressure airflow."
+          }
+        },
+        {
+          "id": "gal-6",
+          "type": "image",
+          "url": "./images/gallery-6.png",
+          "category": {
+            "tr": "Soğuk Zincir",
+            "en": "Cold Chain"
+          },
+          "title": {
+            "tr": "CryoGuard RFID Akıllı Aşı Dolabı",
+            "en": "CryoGuard RFID Smart Vaccine Cabinet"
+          },
+          "description": {
+            "tr": "2–8 °C sıcaklık aralığını çift probla denetleyen, kapı açık kaldığında anlık alarm üreten RFID envanter dolabı.",
+            "en": "Dual-probe 2–8 °C RFID vaccine storage cabinet delivering immediate alerts on door-open or temperature drift."
+          }
+        },
+        {
+          "id": "gal-7",
+          "type": "image",
+          "url": "./images/gallery-7.png",
+          "category": {
+            "tr": "Çevresel Sensör",
+            "en": "Air Quality"
+          },
+          "title": {
+            "tr": "AeroVet CO₂ ve Hava Kalitesi Algılayıcısı",
+            "en": "AeroVet CO₂ & Air Quality Module"
+          },
+          "description": {
+            "tr": "Klinik içi karbondioksit, nem ve anestezik gaz seviyelerini izleyerek havalandırmayı otomatik ayarlayan duvar ünitesi.",
+            "en": "Wall-mounted environmental sensor monitoring CO₂, humidity, and anesthetic gases to drive smart HVAC ventilation."
+          }
+        },
+        {
+          "id": "gal-8",
+          "type": "image",
+          "url": "./images/gallery-8.png",
+          "category": {
+            "tr": "Tele-Veterinerlik",
+            "en": "Tele-Vet"
+          },
+          "title": {
+            "tr": "Tele-Veterinerlik Hasta Sahibi Görüşme İstasyonu",
+            "en": "Tele-Veterinary Pet Owner Consultation"
+          },
+          "description": {
+            "tr": "Taburculuk sonrası evde bakım kontrollerini canlı vital grafikler eşliğinde sürdüren uzaktan danışma ekranı.",
+            "en": "Remote post-discharge consultation desk combining live video check-ins with shared patient telemetry graphs."
+          }
+        },
+        {
+          "id": "gal-video-1",
+          "type": "video",
+          "url": "./videos/vetpulse-promo.webm",
+          "poster": "./images/hero-clinic.png",
+          "category": {
+            "tr": "Tanıtım Videosu",
+            "en": "Promo Video"
+          },
+          "title": {
+            "tr": "VetPulse Akıllı Veteriner Kliniği Tanıtım Filmi",
+            "en": "VetPulse Smart Veterinary Clinic Promo Video"
+          },
+          "description": {
+            "tr": "Canlı EKG nabız simülasyonu, IoT sensör telemetrisi, SmartICU yoğun bakım otomasyonu ve erken uyarı sistemimizin tanıtımı.",
+            "en": "Showcase of our live ECG simulation, IoT sensor telemetry, SmartICU automation, and AI early warning platform."
+          }
+        }
+      ]
+    },
+    "articles": {
+      "title": {
+        "tr": "Makaleler",
+        "en": "Articles"
+      },
+      "subtitle": {
+        "tr": "Akıllı veteriner teknolojileri, IoT sensör kullanımı ve dijital klinik yönetimi üzerine güncel blog yazıları",
+        "en": "Insights and technical articles on smart veterinary technologies, IoT sensors, and digital clinic operations"
+      },
+      "items": [
+        {
+          "id": "iot-yogun-bakim-vital-takip",
+          "image": "./images/solution-automation.png",
+          "date": "2026-12-12",
+          "readTime": {
+            "tr": "5 dk okuma",
+            "en": "5 min read"
+          },
+          "author": "Dr. Selin Demirtaş",
+          "category": {
+            "tr": "Klinik Sensör Teknolojileri",
+            "en": "Clinical Sensor Technologies"
+          },
+          "tags": {
+            "tr": [
+              "iot",
+              "biyometrik sensör",
+              "yoğun bakım",
+              "veteriner"
+            ],
+            "en": [
+              "iot",
+              "biometric sensor",
+              "intensive care",
+              "veterinary"
+            ]
+          },
+          "title": {
+            "tr": "Veteriner Yoğun Bakım Ünitelerinde IoT Sensörlerle Vital Takip",
+            "en": "Continuous Vital Monitoring with IoT Sensors in Veterinary ICUs"
+          },
+          "excerpt": {
+            "tr": "Kablosuz biyometrik tasmalar ve akıllı oksijen kabinleri, kritik hastaların gece nöbetlerindeki hayati değişimlerini saniyeler içinde yakalayarak müdahale süresini kısaltıyor.",
+            "en": "Wireless biometric collars and smart oxygen incubators capture overnight vital shifts in critical patients within seconds, accelerating life-saving intervention."
+          },
+          "content": {
+            "tr": [
+              "Geleneksel veteriner yoğun bakım servislerinde hasta takibi çoğunlukla belirli saat aralıklarında yapılan manuel ölçümlere dayanır. Özellikle gece vardiyasında veya yoğun operasyon günlerinde iki ölçüm arasında gelişebilen ani nabız düşüşü, taşikardi, solunum güçlüğü ya da hipotermi gibi kritik tabloların geç fark edilmesi hasta sağkalımını doğrudan etkileyebilir.",
+              "IoT tabanlı kablosuz biyometrik sensörler bu kör noktayı tamamen ortadan kaldırır. Kedi ve köpeklerin boynuna ya da bacağına takılan ultra hafif VetBand Pro gibi sensör modülleri, hastayı kablolarla rahatsız etmeden saniyelik aralıklarla nabız, solunum hızı ve vücut sıcaklığı verilerini şifreli BLE 5.3 bağlantısı üzerinden klinik ağ geçidine iletir.",
+              "Sensör verileri yalnızca ekranda sayısal olarak gösterilmekle kalmaz; SmartICU-O2 kabinleriyle doğrudan konuşarak kapalı çevrim otomasyon sağlar. Örneğin post-operatif dönemdeki bir kedide vücut ısısı belirlenen alt sınırın altına inmeye başladığında kabin ısıtıcısı yumuşak bir eğriyle devreye girer ve nöbetçi hekimin mobil cihazına renk kodlu bir erken uyarı düşer.",
+              "Sonuç olarak IoT destekli vital takip; klinik ekibin manuel ölçüm yükünü azaltırken veriye dayalı, izlenebilir ve çok daha güvenli bir yoğun bakım standardı oluşturur. Tarih damgalı tüm geçmiş eğriler ayrıca hasta sahiplerine taburculuk raporunda görsel olarak sunulabilmektedir."
+            ],
+            "en": [
+              "In traditional veterinary intensive care units, patient monitoring often relies on manual spot checks taken every few hours. During overnight shifts or busy surgical schedules, acute events such as bradycardia, tachycardia, respiratory distress, or hypothermia developing between checks can significantly affect patient survival.",
+              "IoT-based wireless biometric sensors eliminate those blind spots. Ultra-lightweight wearable modules such as VetBand Pro capture heart rate, respiration rate, and body temperature every second without distressing wired leads, transmitting encrypted telemetry over BLE 5.3 to the local clinic gateway.",
+              "Rather than displaying isolated numbers, these readings interact directly with SmartICU-O2 incubators in a closed automation loop. When a post-operative cat shows an early thermal drop, the warming pad ramps up gently while a color-coded early warning reaches the on-call veterinarian's tablet immediately.",
+              "Ultimately, continuous IoT vital monitoring reduces manual charting burden while establishing a safer, auditable standard of critical care. Historical timestamped graphs can also be shared visually with pet owners in post-discharge summaries."
+            ]
+          }
+        },
+        {
+          "id": "soguk-zincir-asi-guvenligi",
+          "image": "./images/gallery-6.png",
+          "date": "2026-12-03",
+          "readTime": {
+            "tr": "4 dk okuma",
+            "en": "4 min read"
+          },
+          "author": "Müh. Kerem Aksoy",
+          "category": {
+            "tr": "Klinik Otomasyonu",
+            "en": "Clinic Automation"
+          },
+          "tags": {
+            "tr": [
+              "otomasyon",
+              "soğuk zincir",
+              "aşı dolabı",
+              "sıcaklık sensörü"
+            ],
+            "en": [
+              "automation",
+              "cold chain",
+              "vaccine fridge",
+              "temperature sensor"
+            ]
+          },
+          "title": {
+            "tr": "Akıllı Veteriner Kliniklerinde Soğuk Zincir ve Aşı Güvenliği Otomasyonu",
+            "en": "Automating Cold-Chain and Vaccine Safety in Smart Veterinary Clinics"
+          },
+          "excerpt": {
+            "tr": "2–8 °C aralığında saklanması gereken biyolojik ürünlerde elektrik kesintisi veya kapı açık kalma riskine karşı RFID ve çift problu sensör mimarisinin önemi.",
+            "en": "Why dual-probe temperature sensing and RFID inventory tracking protect 2–8 °C veterinary vaccines against power outages and human error."
+          },
+          "content": {
+            "tr": [
+              "Veteriner kliniklerinde uygulanan kuduz, karma ve paraziter biyolojik aşıların etkinliğini koruyabilmesi için üretim tesisinden hastaya uygulanacağı ana kadar kesintisiz biçimde 2 °C ile 8 °C arasında saklanması gerekir. Yalnızca birkaç saatlik sıcaklık sapması veya dolap kapağının tam kapanmaması, yüksek maliyetli tüm aşı stoğunun bozulmasına ve bağışıklama başarısızlığına yol açabilir.",
+              "Geleneksel cıvalı veya pilli dijital termometreler yalnızca anlık değeri gösterir; mesai bitiminden sonra yaşanan elektrik kesintilerini veya kompresör arızalarını kimseye bildirmez. LoRaWAN tabanlı CryoGuard akıllı soğuk zincir modülü ise çift NTC sıcaklık probu ve manyetik kapı kontağıyla dolabın iç sıcaklığını dakikada bir bulut ve yerel sunucuya raporlar.",
+              "Sıcaklık 7.2 °C'yi aştığında veya kapı 45 saniyeden uzun süre açık kaldığında sistem önce klinik içi sesli uyarıyı, ardından sorumlu hekime SMS ve mobil bildirim zincirini tetikler. Dahili RFID okuyucu sayesinde her aşı flakonunun raf ömrü ve parti numarası otomatik olarak envanter listesine işlenir.",
+              "Otomatik soğuk zincir denetimi hem yüksek maddi kayıpların önüne geçer hem de Tarım ve Orman Bakanlığı denetimlerinde ihtiyaç duyulan geriye dönük sıcaklık kayıtlarını tek tıkla PDF raporu olarak üretir."
+            ],
+            "en": [
+              "Veterinary vaccines and biological serums must remain continuously between 2 °C and 8 °C from manufacturer to injection to preserve clinical efficacy. Even a few hours outside this window—or an accidentally ajar door—can compromise an entire inventory and weaken patient immunity.",
+              "Conventional standalone thermometers show only the current reading and cannot alert anyone to midnight power outages or compressor faults. The LoRaWAN-powered CryoGuard module logs interior temperatures every minute using dual NTC probes and a magnetic door contact sensor.",
+              "If temperature approaches 7.2 °C or a door stays open beyond 45 seconds, the system triggers an immediate local chime followed by escalating push and SMS alerts to the clinic manager. Integrated RFID tracking automatically logs batch numbers and upcoming expiration dates.",
+              "Automated cold-chain supervision prevents costly stock losses while generating audit-ready historical temperature logs with a single click for regulatory compliance inspections."
+            ]
+          }
+        },
+        {
+          "id": "mobil-klinik-uygulamalari-iletisim",
+          "image": "./images/solution-app.png",
+          "date": "2026-11-24",
+          "readTime": {
+            "tr": "4 dk okuma",
+            "en": "4 min read"
+          },
+          "author": "Elif Kaya",
+          "category": {
+            "tr": "Dijital Veterinerlik",
+            "en": "Digital Veterinary Care"
+          },
+          "tags": {
+            "tr": [
+              "mobil uygulama",
+              "hasta takibi",
+              "tele-veterinerlik"
+            ],
+            "en": [
+              "mobile app",
+              "patient tracking",
+              "tele-veterinary"
+            ]
+          },
+          "title": {
+            "tr": "Mobil Klinik Uygulamalarının Hasta Sahibi İletişimine Katkısı",
+            "en": "How Mobile Clinic Apps Transform Pet-Owner Communication"
+          },
+          "excerpt": {
+            "tr": "Şeffaf iyileşme güncellemeleri, dijital aşı karneleri ve uzaktan kontrol randevularıyla veteriner kliniklerinde güveni artıran mobil deneyim.",
+            "en": "Building trust in veterinary clinics through transparent recovery logs, digital vaccination passports, and tele-vet check-ins."
+          },
+          "content": {
+            "tr": [
+              "Evcil hayvanını operasyon veya müşahede için kliniğe emanet eden hasta sahipleri için en zor süreç belirsizliktir. Gün içinde bilgi almak amacıyla yapılan tekrarlayan telefon aramaları, bir yandan hasta sahibinin endişesini artırırken diğer yandan klinik danışma masasının ve hekimlerin iş akışını sık sık böler.",
+              "VetPulse gibi entegre mobil klinik uygulamaları bu iletişim sürecini şeffaf ve planlı hale getirir. Hekim, yoğun bakım kontrolü sonrasında tek dokunuşla hastanın genel durumu, beslenme bilgisi ve ilaç saati özetini onayladığında bu güncelleme anında hasta sahibinin telefonuna düşer.",
+              "Taburculuk sonrasında ise dijital aşı takvimi, reçete hatırlatmaları ve kısa görüntülü tele-veterinerlik görüşmeleri tedaviye uyumu ciddi biçimde artırır. Klinik tarafında telefon trafiği azalırken hasta sahipleri kendilerini güvende ve sürecin aktif bir parçası olarak hisseder."
+            ],
+            "en": [
+              "For pet owners leaving a beloved companion at the clinic for surgery or observation, uncertainty is the hardest part. Repeated phone calls throughout the day heighten family anxiety while frequently interrupting reception teams and attending veterinarians.",
+              "Integrated mobile portals like VetPulse turn that communication into a calm, structured experience. With one tap after rounds, a clinician approves a concise status update covering vitals, feeding, and medication timing—delivering peace of mind straight to the owner's phone.",
+              "After discharge, digital vaccination calendars, prescription reminders, and brief tele-veterinary video check-ins keep treatment adherence high while lowering routine phone volume and strengthening long-term clinic trust."
+            ]
+          }
+        }
+      ]
+    },
+    "contact": {
+      "title": {
+        "tr": "İletişim",
+        "en": "Contact"
+      },
+      "subtitle": {
+        "tr": "Akıllı veteriner kliniği kurulumu, canlı demo ve teknik danışmanlık için bize ulaşın",
+        "en": "Reach out for smart veterinary clinic deployment, live demos, and technical consulting"
+      },
+      "infoTitle": {
+        "tr": "İletişim Bilgilerimiz",
+        "en": "Contact Information"
+      },
+      "formTitle": {
+        "tr": "Bize Mesaj Gönderin",
+        "en": "Send Us a Message"
+      },
+      "formSubtitle": {
+        "tr": "Formu doldurarak kliniğiniz için ücretsiz keşif ve fiyat teklifi talep edebilirsiniz.",
+        "en": "Complete the form below to request a complimentary clinic survey and custom proposal."
+      },
+      "mapTitle": {
+        "tr": "Konumumuz (Harita)",
+        "en": "Our Location (Map)"
+      }
+    }
+  }
+}

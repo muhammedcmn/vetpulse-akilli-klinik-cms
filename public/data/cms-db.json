@@ -11,18 +11,18 @@
       "tr": "Patili Dostlar İçin Akıllı Klinik Teknolojileri",
       "en": "Smart Clinic Technologies for Companion Animals"
     },
-    "phone": "+90 (212) 285 00 66",
-    "emergencyPhone": "+90 (850) 305 66 24",
+    "phone": "+90 (242) 310 00 66",
+    "emergencyPhone": "+90 (850) 305 07 24",
     "email": "info@vetpulseklinik.com",
     "address": {
-      "tr": "İTÜ ARI Teknokent, Reşitpaşa Mah. Katar Cad. No:4 İç Kapı No:206, 34467 Sarıyer / İstanbul",
-      "en": "ITU ARI Teknokent, Resitpasa Dist. Katar St. No:4 Suite 206, 34467 Sariyer / Istanbul, Turkiye"
+      "tr": "Antalya Teknokent, Akdeniz Üniversitesi Kampüsü, Dumlupınar Bulvarı, 07070 Konyaaltı / Antalya",
+      "en": "Antalya Teknokent, Akdeniz University Campus, Dumlupinar Blvd, 07070 Konyaalti / Antalya, Turkiye"
     },
     "hours": {
       "tr": "Pazartesi – Cumartesi: 08:30 – 20:00 · Acil Telemetri İzleme: 7/24",
       "en": "Monday – Saturday: 08:30 – 20:00 · Emergency Telemetry Monitoring: 24/7"
     },
-    "mapsEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=29.015%2C41.100%2C29.035%2C41.112&layer=mapnik&marker=41.1062%2C29.0248",
+    "mapsEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=30.635%2C36.888%2C30.665%2C36.906&layer=mapnik&marker=36.8972%2C30.6485",
     "promoVideo": {
       "type": "local",
       "url": "./videos/vetpulse-promo.webm",
@@ -107,8 +107,8 @@
         "en": "Combining Veterinary Compassion with Precision IoT Engineering"
       },
       "aboutExcerpt": {
-        "tr": "VetPulse, klinik içi hata payını azaltmak, yoğun bakımdaki patili hastaların yaşam bulgularını saniye saniye izlemek ve hasta sahiplerine şeffaf bir tedavi süreci sunmak amacıyla İstanbul'da kuruldu. Kablosuz biyometrik tasma sensörlerinden HEPA destekli akıllı oksijen kabinlerine kadar tüm altyapımız tek bir Türkçe ve İngilizce yönetim ekranında konuşur.",
-        "en": "Founded in Istanbul, VetPulse minimizes clinical margin of error, monitors intensive-care patients second by second, and gives pet owners transparent recovery updates. From wireless biometric collar sensors to HEPA-filtered smart oxygen chambers, our entire infrastructure integrates into a single bilingual clinical dashboard."
+        "tr": "VetPulse, klinik içi hata payını azaltmak, yoğun bakımdaki patili hastaların yaşam bulgularını saniye saniye izlemek ve hasta sahiplerine şeffaf bir tedavi süreci sunmak amacıyla Antalya'da kuruldu. Kablosuz biyometrik tasma sensörlerinden HEPA destekli akıllı oksijen kabinlerine kadar tüm altyapımız tek bir Türkçe ve İngilizce yönetim ekranında konuşur.",
+        "en": "Founded in Antalya, VetPulse minimizes clinical margin of error, monitors intensive-care patients second by second, and gives pet owners transparent recovery updates. From wireless biometric collar sensors to HEPA-filtered smart oxygen chambers, our entire infrastructure integrates into a single bilingual clinical dashboard."
       },
       "aboutHighlights": {
         "tr": [
@@ -171,12 +171,12 @@
       },
       "introParagraphs": {
         "tr": [
-          "VetPulse, 2022 yılında veteriner hekimler, biyomedikal mühendisleri ve gömülü IoT yazılım geliştiricileri tarafından İTÜ ARI Teknokent bünyesinde kurulan bir akıllı klinik teknolojileri girişimidir. Geleneksel veteriner kliniklerinde elle tutulan hasta takip formlarının, düzensiz sıcaklık kontrollerinin ve gece nöbetlerinde gözden kaçabilen ani vital değişimlerin yarattığı riskleri ortadan kaldırmayı hedefliyoruz.",
+          "VetPulse, 2022 yılında veteriner hekimler, biyomedikal mühendisleri ve gömülü IoT yazılım geliştiricileri tarafından Akdeniz Üniversitesi Antalya Teknokent bünyesinde kurulan bir akıllı klinik teknolojileri girişimidir. Geleneksel veteriner kliniklerinde elle tutulan hasta takip formlarının, düzensiz sıcaklık kontrollerinin ve gece nöbetlerinde gözden kaçabilen ani vital değişimlerin yarattığı riskleri ortadan kaldırmayı hedefliyoruz.",
           "Geliştirdiğimiz modüler mimari; mevcut klinik odalarına kırma-dökme işlemi gerektirmeden kablosuz sensör ağlarıyla kurulabilir. Yoğun bakım kabinlerinden aşı ve biyolojik örnek dolaplarına, ameliyathane hava kalitesi yönetiminden mobil hasta sahibi bilgilendirme ekranlarına kadar her bileşen merkezi VetPulse bulut veya yerel sunucu paneline şifreli olarak bağlanır.",
           "Bugün Türkiye'nin önde gelen 40'tan fazla veteriner tıp merkezi, hayvan hastanesi ve araştırma laboratuvarı; hasta güvenliğini artırmak, enerji tüketimini optimize etmek ve klinik operasyonlarında tam izlenebilirlik sağlamak için VetPulse altyapısına güvenmektedir."
         ],
         "en": [
-          "VetPulse is a smart clinic technology company founded in 2022 at ITU ARI Teknokent by veterinarians, biomedical engineers, and embedded IoT developers. We set out to eliminate the risks of handwritten patient charts, manual refrigerator checks, and sudden overnight vital shifts that traditional veterinary clinics face.",
+          "VetPulse is a smart clinic technology company founded in 2022 at Akdeniz University Antalya Teknokent by veterinarians, biomedical engineers, and embedded IoT developers. We set out to eliminate the risks of handwritten patient charts, manual refrigerator checks, and sudden overnight vital shifts that traditional veterinary clinics face.",
           "Our modular architecture deploys wirelessly inside existing clinic rooms without structural renovation. From intensive care incubators and vaccine cold-storage units to operating room air-quality controllers and mobile pet-owner dashboards, every node communicates securely with the central VetPulse platform.",
           "Today, more than 40 leading veterinary medical centers, animal hospitals, and research labs across Turkiye rely on VetPulse to raise patient safety, optimize energy efficiency, and maintain complete operational traceability."
         ]

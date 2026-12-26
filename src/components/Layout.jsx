@@ -198,7 +198,7 @@ export default function Layout({ lang, onLangChange, activeRoute, settings, chil
 
           <div className="footer-bottom">
             <span>{settings.copyright?.[lang]}</span>
-            <span>{lang === 'tr' ? 'VetPulse Akıllı Veteriner Teknolojileri · İstanbul' : 'VetPulse Smart Veterinary Technologies · Istanbul'}</span>
+            <span>{lang === 'tr' ? 'VetPulse Akıllı Veteriner Teknolojileri · Antalya' : 'VetPulse Smart Veterinary Technologies · Antalya'}</span>
           </div>
         </div>
       </footer>
